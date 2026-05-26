@@ -1,0 +1,138 @@
+
+:root{
+    --verde:#2e7d32;
+    --verde-claro:#81c784;
+    --fundo:#f1f8e9;
+    --marrom:#5d4037;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    background:var(--fundo);
+    color:#333;
+}
+
+header{
+    background:var(--verde);
+    color:white;
+    padding:18px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 5%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:var(--verde);
+}
+
+.hero{
+    height:60vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1920&q=80') center/cover;
+}
+
+.btn{
+    background:var(--verde-claro);
+    border:none;
+    padding:12px 25px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    margin-top:10px;
+}
+
+#chatIA,
+#chatUsuarios{
+    height:300px;
+    overflow-y:auto;
+    border:1px solid #ccc;
+    border-radius:8px;
+    padding:10px;
+    background:#fafafa;
+    margin-bottom:15px;
+}
+
+.post{
+    background:#f1f8e9;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+.msg-user{
+    text-align:right;
+    margin:10px 0;
+    color:#1565c0;
+}
+
+.msg-bot{
+    text-align:left;
+    margin:10px 0;
+    color:var(--verde);
+}
+
+footer{
+    background:var(--marrom);
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+}
